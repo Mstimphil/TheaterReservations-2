@@ -14,7 +14,7 @@ public class TheaterReservations {
         int indexOfSpace = 0;
         String firstName;
         firstName = fullName.substring(0,indexOfSpace);
-        String lastName = fullName.substring(indexOfSpace + 1);
+        String lastName = fullName.substring(indexOfSpace);
 
         System.out.println("What date will you be coming (MM/dd/yyyy)");
         String getDate = myScanner.nextLine();
@@ -25,8 +25,14 @@ public class TheaterReservations {
         System.out.println("How many tickets would you like?");
         int getTickets = myScanner.nextInt();
 
+        String ticketString = getTickets == 1 ? " ticket" : " tickets";
+        String confirmationMessage = getTickets + ticketString + " reserved for " + date + " under " + lastName + ", " + firstName;
+        System.out.println(confirmationMessage);
 
-        
+        myScanner.close();
+
+
+
 
 
     }
