@@ -21,6 +21,11 @@ public class TheaterReservations {
 
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("MM/dd/yyyy");
         LocalDate date = LocalDate.parse(getDate, formatter);
+
+        System.out.println("How many tickets would you like?");
+        int getTickets = myScanner.nextInt();
+
+
         
 
 
